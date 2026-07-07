@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0014: Product Launch Strategy</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0014: Product Launch Strategy</h1>
+      <p><em>Ready ka nang i-launch ang product mo — alamin ang tamang paraan para magkaroon ng successful launch.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Mai-launch mo ang product mo sa Product Hunt o BetaList at magkaroon ng initial traction.
+      </div>
+
+      <h2>Product Hunt Launch Basics</h2>
+      <p>Ang <strong>Product Hunt (PH)</strong> ay ang pinaka-popular na platform para mag-launch ng digital product. Ganito ito gumagana:</p>
+      <ul>
+        <li>Mag-submit ng product sa PH (may guidelines at scheduling)</li>
+        <li>Sa araw ng launch, may voting at comments from the community</li>
+        <li>Ang mga top products ay nakakakuha ng maraming exposure at users</li>
+        <li>Hindi kailangan manalo — ang process mismo ay valuable para sa feedback</li>
+      </ul>
+
+      <h2>Pre-Launch Checklist</h2>
+      <p>Ang successful launch ay nagsisimula ng ilang linggo bago ang actual launch:</p>
+      <ul>
+        <li><strong>Build an audience:</strong> Mag-post tungkol sa product mo sa social media for weeks before launch</li>
+        <li><strong>Get a hunter:</strong> Sa Product Hunt, mas effective kung may known "hunter" ang mag-submit ng product mo</li>
+        <li><strong>Prepare assets:</strong> GIF demo, screenshots, compelling tagline at description</li>
+        <li><strong>Email list:</strong> I-notify ang subscribers mo sa launch day</li>
+        <li><strong>Launch day:</strong> Maging active sa comments, mag-thank you sa supporters</li>
+      </ul>
+
+      <h2>Other Launch Platforms</h2>
+      <ul>
+        <li><strong>BetaList:</strong> Para sa beta-stage products. Mas maliit but mas targeted</li>
+        <li><strong>Hacker News:</strong> "Show HN" — para sa developer tools. Brutal but honest feedback</li>
+        <li><strong>Reddit:</strong> Mag-post sa relevant subreddits (r/SideProject, r/SaaS)</li>
+        <li><strong>LinkedIn:</strong> I-announce sa network mo</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Kailan dapat magsimula ang preparation para sa Product Hunt launch?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Isang araw bago mag-launch</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Ilang linggo bago ang actual launch</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Pagkatapos mag-launch</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Alin ang HINDI kabilang sa pre-launch preparation?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Mag-build ng audience sa social media</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Maghanda ng demo GIF at screenshots</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Mag-delete ng product page after launch</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Launch Preparation</h3>
+        <p><strong>1.</strong> Gumawa ng Product Hunt account at mag-explore ng similar products.</p>
+        <p><strong>2.</strong> Sumulat ng product description at tagline para sa PH launch.</p>
+        <p><strong>3.</strong> Gumawa ng demo GIF ng product mo (gamit ang OBS o ScreenToGif).</p>
+        <p><strong>4.</strong> Mag-set ng launch date at gumawa ng promotion plan.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang Product Hunt ang best platform para mag-launch ng digital product</li>
+        <li>Ang preparation ay dapat magsimula ng ilang linggo bago ang launch</li>
+        <li>Maghanda ng demo assets at mag-build ng audience nang maaga</li>
+        <li>Maging active sa comments sa launch day at mag-thank you sa supporters</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Product Hunt Launch Guide</strong> — Libreng official step-by-step guide para sa Product Hunt launch. <a href="https://www.producthunt.com/launch" target="_blank" rel="noopener">Bisitahin (libre)</a></li>
+        <li><strong>Product Hunt Ship</strong> — Libreng launch checklist at community. <a href="https://ship.producthunt.com/" target="_blank" rel="noopener">Tingnan</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'c' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0004: Pricing, Contracts, at Basic Accounting</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0004: Pricing, Contracts, at Basic Accounting</h1>
+      <p><em>Matutong mag-presyo ng services, gumawa ng contract, at mag-manage ng finances bilang freelancer.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng sariling rate card at template ng service agreement na protektado ka at ang iyong client.
+      </div>
+
+      <h2>Fixed vs Hourly vs Value-Based Pricing</h2>
+      <p>Tatlong paraan ng pagpe-presyo:</p>
+      <ul>
+        <li><strong>Hourly:</strong> ₱X per hour. Problema: Hindi ka kikita kapag mabilis ka. Reward ang slowness.</li>
+        <li><strong>Fixed:</strong> Isang presyo para sa buong project. Problema: Scope creep. Solution: Very detailed scope of work.</li>
+        <li><strong>Value-based:</strong> Presyo batay sa ROI ng client. Halimbawa: Kung ang e-commerce site mo ay magdadala ng ₱100,000 sales/month, ang ₱30,000 na presyo ay mura pa rin para sa kanila.</li>
+      </ul>
+      <p>Para sa beginners, magsimula sa <strong>fixed pricing</strong> na may detailed scope. Eventually, mag-transition sa <strong>value-based</strong> para sa mas malaking kita.</p>
+
+      <h2>Parts ng Service Agreement</h2>
+      <p>Ang contract ay hindi para sa worst case — ito ay para magkasundo kayo ni client sa expectations. Dapat mayroon ito:</p>
+      <ul>
+        <li><strong>Scope of Work:</strong> Exactly kung ano ang gagawin mo (at hindi gagawin)</li>
+        <li><strong>Timeline:</strong> Milestones at deadlines</li>
+        <li><strong>Payment Terms:</strong> 50% downpayment, 50% upon completion. O kaya monthly retainer.</li>
+        <li><strong>Revisions:</strong> Ilang rounds ng revisions ang kasama</li>
+        <li><strong>Termination clause:</strong> Paano mag-e-end ang agreement kung may problema</li>
+        <li><strong>Confidentiality:</strong> Hindi mo idi-disclose ang kanilang data</li>
+      </ul>
+
+      <h2>Rate Card Template</h2>
+      <p>Gumawa ng rate card na ganito:</p>
+      <pre><code>Web Development Services — Rate Card
+
+Website Development (WordPress)    ₱15,000 - ₱30,000
+Website Development (Next.js)      ₱25,000 - ₱60,000
+SEO Optimization                   ₱8,000 - ₱15,000
+Monthly Maintenance                ₱3,000 - ₱8,000/month
+Consultation (per hour)            ₱1,500</code></pre>
+
+      <h2>Basic Accounting for Freelancers</h2>
+      <p>Gamitin ang <strong>Wave</strong> (libre) para sa invoicing at accounting. I-set up ang accounts mo:</p>
+      <ul>
+        <li><strong>Business bank account:</strong> Hiwalay ang personal at business money</li>
+        <li><strong>Invoice:</strong> Send agad after project completion. May payment terms (e.g., Net 15).</li>
+        <li><strong>Track expenses:</strong> Domain, hosting, tools, courses — lahat pwedeng i-deduct sa taxes</li>
+        <li><strong>BIR Registration:</strong> Magparehistro bilang self-employed professional (more on this sa Lesson 0018)</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Anong pricing method ang pinaka-ideal para sa experienced freelancers na may proven track record?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Hourly pricing</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Value-based pricing</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Fixed pricing</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Bakit mahalaga ang detailed Scope of Work sa contract?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Para protektado ka sa scope creep</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Para mas mahaba ang contract</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Para magmukhang professional</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Rate Card at Contract</h3>
+        <p><strong>1.</strong> Gumawa ng sarili mong rate card batay sa niche na pinili mo sa Lesson 1.</p>
+        <p><strong>2.</strong> Mag-download ng service agreement template at i-customize para sa iyong services.</p>
+        <p><strong>3.</strong> Mag-set up ng Wave account at gumawa ng sample invoice.</p>
+        <p><strong>4.</strong> Ilista ang mga business expenses mo ngayon na pwedeng i-declare sa BIR.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Value-based pricing > Fixed > Hourly para sa mas malaking kita</li>
+        <li>Ang contract ay para sa alignment ng expectations, hindi para sa worst case</li>
+        <li>Gumawa ng rate card para maging professional ang presentation mo</li>
+        <li>Hiwalay ang business at personal accounts para madali ang accounting</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>YouTube: Pricing for Freelancers — Flux Academy</strong> — Libreng tutorial kung paano mag-presyo ng web design services. <a href="https://youtube.com/@FluxAcademy" target="_blank" rel="noopener">Panoorin</a></li>
+        <li><strong>Taxumo Blog: BIR Registration for Freelancers</strong> — Step-by-step guide para sa Philippine freelancers. <a href="https://taxumo.com/blog/" target="_blank" rel="noopener">Basahin</a></li>
+        <li><strong>Tool: Wave</strong> — Libreng invoicing at accounting. <a href="https://waveapps.com/" target="_blank" rel="noopener">Mag-sign up</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'a' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

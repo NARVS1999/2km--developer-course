@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0005: Building Full-Stack Web Apps</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0005: Building Full-Stack Web Apps</h1>
+      <p><em>Mag-level up sa MERN/Next.js stack para maka-avail ng high-ticket projects.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng isang full-stack project (e-commerce demo o blog with CMS) na pwedeng ilagay sa portfolio.
+      </div>
+
+      <h2>Bakit Next.js?</h2>
+      <p>Ang <strong>Next.js</strong> ay React framework na may kasamang server-side rendering, routing, at API routes. Ito ang isa sa pinaka-in-demand na technology ngayon para sa mga web developers. Maraming clients ang naghahanap ng Next.js developers para sa kanilang projects.</p>
+      <ul>
+        <li><strong>Server Components:</strong> Mas mabilis na page load</li>
+        <li><strong>API Routes:</strong> Pwedeng backend na rin sa loob ng same project</li>
+        <li><strong>File-based Routing:</strong> Simple at intuitive</li>
+        <li><strong>Vercel Deployment:</strong> One-click deploy from GitHub</li>
+      </ul>
+
+      <h2>Authentication at Headless CMS</h2>
+      <p>Para sa client projects, kadalasan kailangan mo ng:</p>
+      <ul>
+        <li><strong>Authentication:</strong> NextAuth.js o Clerk para sa login/signup</li>
+        <li><strong>Headless CMS:</strong> Strapi o Sanity para sa content management. Mas madali para sa client na i-update ang content nila.</li>
+        <li><strong>Database:</strong> MongoDB o PostgreSQL (via Prisma)</li>
+      </ul>
+
+      <h2>Sample Project: E-Commerce Demo</h2>
+      <p>Gumawa ng simpleng e-commerce site na may:</p>
+      <ul>
+        <li>Product listing mula sa CMS (Strapi/Sanity)</li>
+        <li>Cart functionality (React Context o Zustand)</li>
+        <li>Stripe checkout integration</li>
+        <li>Deploy sa Vercel</li>
+      </ul>
+      <p>Ito ang magiging portfolio piece mo na magpapa-impress sa potential clients.</p>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang isang advantage ng Next.js kumpara sa plain React?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> May kasama nang server-side rendering at API routes</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Mas maraming developers ang gumagamit nito</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Libre ang hosting</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Anong CMS ang pwedeng gamitin para sa client-friendly content management?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> WordPress (self-hosted)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Strapi o Sanity (headless CMS)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Google Docs</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Full-Stack Portfolio Piece</h3>
+        <p><strong>1.</strong> Gumawa ng Next.js project (npx create-next-app).</p>
+        <p><strong>2.</strong> Mag-set up ng Strapi o Sanity bilang headless CMS.</p>
+        <p><strong>3.</strong> Gumawa ng product listing page na kumukuha ng data mula sa CMS.</p>
+        <p><strong>4.</strong> Mag-deploy sa Vercel at i-link sa portfolio mo.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang Next.js ay isang React framework na may built-in SSR, routing, at API routes</li>
+        <li>Gumamit ng headless CMS para sa client-friendly content management</li>
+        <li>Ang full-stack project ay magandang portfolio piece para sa high-ticket clients</li>
+        <li>I-deploy sa Vercel para sa free hosting at automatic deployment</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: Next.js &amp; React - The Complete Guide — Maximilian Schwarzmüller</strong> — Pinaka-komprehensibong Next.js course. Sulit na sulit ang ₱599. <a href="https://www.udemy.com/course/nextjs-react-the-complete-guide/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>Next.js Official Docs</strong> — Libre at napaka-detalyado. <a href="https://nextjs.org/docs" target="_blank" rel="noopener">Basahin</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'a', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

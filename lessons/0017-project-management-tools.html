@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0017: Project Management Tools</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0017: Project Management Tools (Trello, ClickUp, Notion)</h1>
+      <p><em>Habang lumalaki ang business mo, kailangan mo ng sistema para i-manage ang projects at team.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makapag-set up ka ng project management system (gamit ang Trello, ClickUp, o Notion) para sa iyong freelance business.
+      </div>
+
+      <h2>Paghahambing ng Tools</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Best Para sa</th>
+            <th>Free Tier</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Trello</td>
+            <td>Simple projects, kanban boards</td>
+            <td>Oo, unlimited boards</td>
+          </tr>
+          <tr>
+            <td>ClickUp</td>
+            <td>Complex projects, team collaboration</td>
+            <td>Oo, generous free tier</td>
+          </tr>
+          <tr>
+            <td>Notion</td>
+            <td>All-in-one workspace, docs + project management</td>
+            <td>Oo, personal use</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Project Management Workflow</h2>
+      <p>Gamit ang Trello o ClickUp, i-organize ang projects mo sa ganitong columns:</p>
+      <pre><code>Backlog | To Do | In Progress | Review | Done</code></pre>
+      <p>Para sa bawat project/client, gumawa ng hiwalay na board o folder na may:</p>
+      <ul>
+        <li>Tasks na may due dates at assignees</li>
+        <li>Checklist para sa bawat task</li>
+        <li>Attachments (designs, files, references)</li>
+        <li>Comments para sa communication</li>
+      </ul>
+
+      <h2>Notion para sa Business Workspace</h2>
+      <p>Pwedeng gawin sa Notion ang lahat:</p>
+      <ul>
+        <li><strong>CRM:</strong> Database ng leads at clients</li>
+        <li><strong>Project tracker:</strong> Kanban board o table view</li>
+        <li><strong>Wiki:</strong> Documentation ng processes at SOPs</li>
+        <li><strong>Finance tracker:</strong> Income at expenses</li>
+        <li><strong>Content calendar:</strong> Blog at social media posts</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Aling tool ang best para sa simple kanban project management?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Trello</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Excel</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Google Docs</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Ano ang ideal na workflow columns para sa project board?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Backlog → To Do → In Progress → Review → Done</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Start → Middle → End</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Idea → Code → Deploy</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Project Management Setup</h3>
+        <p><strong>1.</strong> Pumili ng isang tool (Trello, ClickUp, o Notion) at mag-sign up.</p>
+        <p><strong>2.</strong> Gumawa ng board para sa iyong freelance business: Backlog, To Do, In Progress, Review, Done.</p>
+        <p><strong>3.</strong> Magdagdag ng tasks para sa mga current projects.</p>
+        <p><strong>4.</strong> I-set up ang due dates at priorities.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Trello = simple kanban; ClickUp = complex projects; Notion = all-in-one</li>
+        <li>Gumamit ng Backlog → To Do → In Progress → Review → Done workflow</li>
+        <li>Ang Notion ay pwedeng maging CRM, project tracker, at wiki in one place</li>
+        <li>Ang project management system ay nagse-save ng oras at nagre-reduce ng stress</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>YouTube: Notion Mastery — Marie Poulin</strong> — Libreng Notion tutorials. <a href="https://youtube.com/@MariePoulin" target="_blank" rel="noopener">Panoorin</a></li>
+        <li><strong>Trello Guide</strong> — Libreng official guide. <a href="https://trello.com/guide" target="_blank" rel="noopener">Basahin</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'a', q2: 'a' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0008: WordPress + Elementor for Quick Sites</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0008: WordPress + Elementor for Quick Sites</h1>
+      <p><em>Maraming small business clients ang naghahanap ng WordPress sites. Alamin kung paano gumawa ng professional sites nang mabilis.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng isang WordPress site gamit ang Elementor, na pwedeng i-offer sa small business clients.
+      </div>
+
+      <h2>Bakit WordPress?</h2>
+      <p>Mahigit 40% ng websites sa mundo ay naka-WordPress. Para sa freelancer na nagse-serve ng small businesses, ang WordPress ay:</p>
+      <ul>
+        <li><strong>Madali para sa clients:</strong> Pwede nilang i-update ang content nila nang walang dev</li>
+        <li><strong>Mabilis i-develop:</strong> Gamit ang themes at plugins, kaya mong gumawa ng site sa loob ng 1-2 araw</li>
+        <li><strong>Mataas ang demand:</strong> Maraming local business owners ang naghahanap ng WordPress developer</li>
+        <li><strong>Pwedeng i-scale:</strong> Mula simpleng blog hanggang e-commerce (WooCommerce)</li>
+      </ul>
+
+      <h2>WordPress Setup Basics</h2>
+      <ul>
+        <li><strong>Hosting:</strong> Para sa client sites, gumamit ng managed WordPress hosting (e.g., SiteGround, Hostinger)</li>
+        <li><strong>Domain:</strong> Pwedeng i-rehistro via GoDaddy, Namecheap, o hosting provider</li>
+        <li><strong>Elementor:</strong> Page builder na drag-and-drop. May libre at pro version</li>
+        <li><strong>Essential plugins:</strong> Yoast SEO, WP Forms, Akismet (anti-spam)</li>
+      </ul>
+
+      <h2>Pagpe-presyo ng WordPress Sites</h2>
+      <p>Pwedeng ganito ang offer mo:</p>
+      <pre><code>Basic Site (5 pages + contact form)      ₱10,000 - ₱15,000
+Business Site (10 pages + blog + SEO)    ₱20,000 - ₱35,000
+E-commerce (WooCommerce + 20 products)   ₱25,000 - ₱50,000
+Monthly Maintenance                       ₱2,000 - ₱5,000/month</code></pre>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Anong percentage ng websites ang gumagamit ng WordPress?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Mahigit 40%</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Mahigit 10%</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Mahigit 70%</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Ano ang Elementor?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Isang WordPress hosting provider</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Isang page builder na drag-and-drop para sa WordPress</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Isang security plugin para sa WordPress</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: WordPress Business Site</h3>
+        <p><strong>1.</strong> Mag-set up ng WordPress site (local o sa hosting).</p>
+        <p><strong>2.</strong> Mag-install ng Elementor at gumawa ng homepage layout.</p>
+        <p><strong>3.</strong> Gumawa ng 5 pages: Home, About, Services, Blog, Contact.</p>
+        <p><strong>4.</strong> I-install ang Yoast SEO at i-optimize ang pages.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>WordPress ang pinaka-popular na CMS — 40%+ ng web ay naka-WordPress</li>
+        <li>Elementor drag-and-drop builder ay nagpapabilis ng development</li>
+        <li>Mag-presyo nang tama — may value ang iyong service</li>
+        <li>I-offer ang monthly maintenance para sa recurring income</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: WordPress for Beginners: Create a Website Step by Step — Brad Schiff</strong> — Kumpletong WordPress course. <a href="https://www.udemy.com/course/wordpress-for-beginners-create-a-website-blog-step-by-step/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>WordPress Codex</strong> — Libreng official documentation. <a href="https://wordpress.org/documentation/" target="_blank" rel="noopener">Basahin</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'a', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0013: Payment Integration</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0013: Payment Integration</h1>
+      <p><em>Matutong mag-integrate ng payment gateway para maka-accept ng payments online.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng maliit na app na may payment gateway integration (Stripe o Paymongo).
+      </div>
+
+      <h2>Stripe vs Paymongo</h2>
+      <ul>
+        <li><strong>Stripe:</strong> Global payment processor. Maganda kung nagbebenta ka sa international clients. Pwedeng mag-accept ng credit card, GCash, GrabPay (via Stripe Payment Elements).</li>
+        <li><strong>Paymongo:</strong> Philippine-based payment gateway. Direct support for GCash, GrabPay, Atome, at mga local bank transfers. Mas madali para sa PH customers.</li>
+      </ul>
+
+      <h2>Stripe Integration Basics</h2>
+      <p>Sa Next.js app, ganito ang basic Stripe integration:</p>
+      <pre><code>// API Route: pages/api/create-checkout-session.js
+import Stripe from 'stripe';
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
+
+export default async function handler(req, res) {
+  const session = await stripe.checkout.sessions.create({
+    payment_method_types: ['card'],
+    line_items: [{ price_data: {
+      currency: 'php',
+      product_data: { name: 'Product Name' },
+      unit_amount: 50000, // ₱500.00
+    }, quantity: 1 }],
+    mode: 'payment',
+    success_url: 'https://yoursite.com/success',
+    cancel_url: 'https://yoursite.com/cancel',
+  });
+  res.json({ url: session.url });
+}</code></pre>
+
+      <h2>Subscription Models</h2>
+      <p>Para sa recurring income, gumamit ng subscription model:</p>
+      <ul>
+        <li><strong>Monthly retainer:</strong> Client pays fixed amount monthly para sa maintenance</li>
+        <li><strong>SaaS subscription:</strong> User pays monthly/yearly para sa product access</li>
+        <li><strong>Payment plans:</strong> I-split ang payment sa 2-3 installments</li>
+      </ul>
+      <p>Suportado ng Stripe ang subscriptions via <code>stripe.subscriptions.create()</code>.</p>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Aling payment gateway ang mas recommended para sa Philippine customers (GCash, GrabPay)?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Stripe</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Paymongo</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> PayPal</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Anong Stripe feature ang ginagamit para sa recurring payments?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Stripe Checkout</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Stripe Subscriptions</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Stripe Connect</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Payment-Enabled App</h3>
+        <p><strong>1.</strong> Gumawa ng Next.js app na may isang product page.</p>
+        <p><strong>2.</strong> I-integrate ang Stripe Checkout (gamit ang test mode).</p>
+        <p><strong>3.</strong> I-set up ang success at cancel pages.</p>
+        <p><strong>4.</strong> I-test ang payment flow gamit ang Stripe test card (4242 4242 4242 4242).</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Gumamit ng Stripe para sa international payments, Paymongo para sa PH payments</li>
+        <li>Ang Stripe Checkout ay madaling i-integrate — ilang lines of code lang</li>
+        <li>Subscription model para sa recurring income</li>
+        <li>I-test ang payment flow gamit ang Stripe test mode bago mag-live</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Stripe Docs: Payment Integration</strong> — Libreng dokumentasyon. <a href="https://stripe.com/docs/payments" target="_blank" rel="noopener">Basahin</a></li>
+        <li><strong>Paymongo Docs</strong> — Philippine payment gateway documentation. <a href="https://paymongo.com/docs" target="_blank" rel="noopener">Basahin</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0018: Tax Compliance sa Pilipinas</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0018: Tax Compliance sa Pilipinas (BIR, DTI, SEC)</h1>
+      <p><em>Maging legal at compliant sa gobyerno para iwas problema at ma-enjoy ang benefits ng pagiging registered freelancer.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+Malaman mo ang steps para magparehistro bilang self-employed professional o OPC sa BIR at DTI.
+      </div>
+
+      <h2>Bakit Kailangan Magparehistro?</h2>
+      <p>Bilang freelancer, ikaw ay <strong>self-employed</strong> sa mata ng BIR. Kailangan mong magparehistro para:</p>
+      <ul>
+        <li><strong>Maging legal:</strong> May karapatan kang maningil at mag-issue ng official receipts</li>
+        <li><strong>Makapag-avail ng loans:</strong> Kailangan ng ITR para sa housing/car loans</li>
+        <li><strong>Makapag-contract sa companies:</strong> Mas gusto ng companies na may registered ka</li>
+        <li><strong>Makapag-avail ng benefits:</strong> SSS, PhilHealth, Pag-IBIG</li>
+      </ul>
+
+      <h2>Steps sa Pagpaparehistro</h2>
+      <ol>
+        <li><strong>DTI Business Name Registration:</strong> Magrehistro ng business name (online sa dti.gov.ph). Ito ay ₱200-₱500 lang.</li>
+        <li><strong>Barangay Clearance:</strong> Kunin sa barangay hall kung saan ka nakatira.</li>
+        <li><strong>BIR Registration:</strong> Pumunta sa RDO kung saan ka nakatira. Dalhin ang DTI certificate, barangay clearance, at valid ID. Kunin ang COR (Certificate of Registration).</li>
+        <li><strong>Books of Accounts:</strong> Magparehistro ng books of accounts sa BIR (journal, ledger, at cash receipts book).</li>
+        <li><strong>SSS, PhilHealth, Pag-IBIG:</strong> Magrehistro bilang self-employed member.</li>
+      </ol>
+
+      <h2>Tax Types para sa Freelancers</h2>
+      <ul>
+        <li><strong>8% Flat Rate:</strong> Kung ang gross income mo ay ≤ ₱3M/year. 8% ng gross income minus ₱250,000 deduction.</li>
+        <li><strong>Graduated Rates:</strong> Kung > ₱3M/year o pinili mo ito. Progressive tax rates.</li>
+        <li><strong>Percentage Tax:</strong> Kapag graduated ang pinili mo, may 3% percentage tax quarterly.</li>
+      </ul>
+      <p>Para sa karamihan ng freelancers, ang <strong>8% flat rate</strong> ang pinaka-advantageous.</p>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang unang step sa pagpaparehistro bilang freelancer sa Pilipinas?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> BIR Registration</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> DTI Business Name Registration</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> SSS Registration</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Anong tax rate ang recommended para sa freelancers na ≤ ₱3M annual income?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> 30% corporate tax</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> 8% flat rate</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> 15% VAT</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Registration Checklist</h3>
+        <p><strong>1.</strong> Mag-apply ng DTI business name registration (online).</p>
+        <p><strong>2.</strong> I-compile ang requirements para sa BIR registration.</p>
+        <p><strong>3.</strong> Mag-attend ng libreng Taxumo webinar para sa detailed steps.</p>
+        <p><strong>4.</strong> I-set up ang bookkeeping system (Wave o Google Sheets).</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>DTI registration muna, then BIR, then SSS/PhilHealth/Pag-IBIG</li>
+        <li>Ang 8% flat rate ang best option para sa karamihan ng freelancers</li>
+        <li>Kailangan ang official receipts at books of accounts</li>
+        <li>Mag-file ng taxes quarterly at annually</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Taxumo Webinars</strong> — Libreng seminars about PH tax compliance para sa freelancers. <a href="https://taxumo.com/webinars/" target="_blank" rel="noopener">Mag-register</a></li>
+        <li><strong>Udemy: Bookkeeping for Beginners: A Complete Step-by-Step Guide</strong> — Matuto ng DIY bookkeeping. <a href="https://www.udemy.com/course/bookkeeping-for-beginners-a-complete-step-by-step-guide/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0002: Portfolio Website na Mapapansin</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0002: Portfolio Website na Mapapansin</h1>
+      <p><em>Gumawa ng portfolio site na hindi lang maganda — kundi nagko-convert ng visitors sa clients.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng live portfolio website na may at least 2 sample projects, case studies, at contact form.
+      </div>
+
+      <h2>Ano ang Dapat Nilalaman ng Portfolio</h2>
+      <p>Hindi sapat ang "Hi, I'm a web developer." Dapat sagutin ng portfolio mo ang tanong na: <strong>"Ano ang magagawa mo para sa akin?"</strong></p>
+      <ul>
+        <li><strong>Hero section:</strong> Pangalan + value proposition + call to action</li>
+        <li><strong>Projects/Case Studies:</strong> Screenshot + problema na sinolve + technology na ginamit + results (metrics kung meron)</li>
+        <li><strong>Services:</strong> Anong klase ng projects ang pwedeng i-avail sa iyo</li>
+        <li><strong>About:</strong> Maikling kwento ng iyong background at bakit ka dapat pagkatiwalaan</li>
+        <li><strong>Contact:</strong> Form + links (LinkedIn, GitHub, email)</li>
+      </ul>
+
+      <h2>Portfolio Structure</h2>
+      <p>Gamitin ang structure na ito para sa iyong portfolio HTML:</p>
+      <pre><code>&lt;header&gt;
+  &lt;h1&gt;Juan Dela Cruz&lt;/h1&gt;
+  &lt;p&gt;Freelance Web Developer — Next.js &amp; WordPress Specialist&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;section id="projects"&gt;
+  &lt;article class="case-study"&gt;
+    &lt;img src="project1.jpg" alt="Project 1"&gt;
+    &lt;h3&gt;E-Commerce Site para sa Local Brand&lt;/h3&gt;
+    &lt;p&gt;Problem: Walang online presence. Solution: Next.js + Stripe. Result: 40% increase sa inquiries.&lt;/p&gt;
+    &lt;a href="#"&gt;Live Demo&lt;/a&gt;
+  &lt;/article&gt;
+&lt;/section&gt;</code></pre>
+
+      <h2>Hosting sa Netlify o Vercel (Libre)</h2>
+      <p>Parehong libre ang <strong>Netlify</strong> at <strong>Vercel</strong> para sa static sites. Steps:</p>
+      <ul>
+        <li>Push ang portfolio code mo sa GitHub repository</li>
+        <li>Pumunta sa Netlify.com at mag-sign up gamit ang GitHub</li>
+        <li>Click "Add new site" → "Import from GitHub"</li>
+        <li>Piliin ang repo at automatic na ma-de-deploy</li>
+        <li>Pwedeng mag-custom domain (optional)</li>
+      </ul>
+
+      <h2>Mini-Project: Portfolio</h2>
+      <p>Gamit ang iyong natutunan sa HTML/CSS/JS (o Tailwind), gumawa ng portfolio website:</p>
+      <ul>
+        <li>May at least 2 sample projects na may case study format</li>
+        <li>May contact form (gamit ang Formspree o Netlify Forms)</li>
+        <li>Responsive (gumagana sa mobile)</li>
+        <li>Naka-deploy sa Netlify o Vercel</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang pinakamahalagang tanong na dapat sagutin ng portfolio mo?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Anong technology ang alam ko?</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Ano ang magagawa ko para sa client?</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Gaano katagal na akong nag-code?</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Saan pwedeng mag-deploy ng portfolio nang libre?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Netlify o Vercel</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Google Drive</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Facebook Pages</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Live Portfolio</h3>
+        <p><strong>1.</strong> Gumawa ng portfolio HTML/CSS na may case study format para sa 2 projects.</p>
+        <p><strong>2.</strong> Mag-set up ng contact form (Formspree o Netlify Forms).</p>
+        <p><strong>3.</strong> I-deploy sa Netlify o Vercel.</p>
+        <p><strong>4.</strong> I-link ang portfolio sa LinkedIn profile mo.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang portfolio ay <strong>sales tool</strong>, hindi lang gallery ng code</li>
+        <li>Gumamit ng case study format: Problem → Solution → Result</li>
+        <li>Mag-deploy sa Netlify o Vercel para sa libreng hosting</li>
+        <li>Lagyan ng contact form para madali kang ma-reach ng clients</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: Modern HTML &amp; CSS From The Beginning — Brad Traversy</strong> — Kumpletong HTML/CSS course kasama ang portfolio project. <a href="https://www.udemy.com/course/modern-html-css-from-the-beginning/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>FreeCodeCamp: Responsive Web Design</strong> — Libreng kurso sa HTML at CSS. <a href="https://www.freecodecamp.org/learn/responsive-web-design/" target="_blank" rel="noopener">Simulan</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'a' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

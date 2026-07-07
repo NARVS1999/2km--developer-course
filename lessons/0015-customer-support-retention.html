@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0015: Customer Support &amp; Retention</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0015: Customer Support &amp; Retention</h1>
+      <p><em>Mas mura ang mag-retain ng existing customer kumpara sa humanap ng bago. Alamin kung paano panatilihing masaya ang clients at users.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makapag-set up ka ng customer support system para sa product o freelance services mo.
+      </div>
+
+      <h2>Bakit Mahalaga ang Customer Success?</h2>
+      <p>Ang <strong>Customer Success</strong> ay ang process ng pagtiyak na ang clients/users mo ay naa-achieve ang goals nila gamit ang product/service mo. Kapag successful sila, magre-renew at magre-refer sila.</p>
+      <ul>
+        <li><strong>Retention:</strong> Mas mura kaysa acquisition. Ang 5% increase sa retention ay 25-95% increase sa profit</li>
+        <li><strong>Referrals:</strong> Ang happy customer ang best marketing channel</li>
+        <li><strong>Feedback:</strong> Ang customers ang best source ng product improvement ideas</li>
+      </ul>
+
+      <h2>Support Systems para sa Freelancers</h2>
+      <ul>
+        <li><strong>Email:</strong> Professional email (hindi Gmail) na may support tag</li>
+        <li><strong>Knowledge base:</strong> FAQ page o documentation para sa common questions</li>
+        <li><strong>Intercom/Crisp:</strong> Live chat widget para sa website (may free tier)</li>
+        <li><strong>SLA (Service Level Agreement):</strong> I-set ang expectations — "I will respond within 24 hours on weekdays"</li>
+      </ul>
+
+      <h2>Customer Onboarding</h2>
+      <p>Ang first impression ay mahalaga. I-set ang bagong client/user para sa success:</p>
+      <ul>
+        <li><strong>Welcome email:</strong> I-explain ang process, timeline, at contact info</li>
+        <li><strong>Onboarding call:</strong> I-set ng 15-30 min call para magkaintindihan</li>
+        <li><strong>Checklist:</strong> Bigyan ng "next steps" na malinaw</li>
+        <li><strong>Regular check-ins:</strong> Weekly update ng progress</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang Customer Success?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Pagbebenta ng additional products sa customer</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Pagtiyak na naa-achieve ng customer ang goals nila gamit ang product/service mo</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> 24/7 na customer support</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Ano ang isang paraan para mag-retain ng clients?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Regular check-ins at updates</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Iwasan ang communication para hindi sila ma-disturb</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Babaan ang presyo kada buwan</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Customer Support Setup</h3>
+        <p><strong>1.</strong> Gumawa ng FAQ page para sa services/product mo.</p>
+        <p><strong>2.</strong> Sumulat ng welcome email template para sa bagong clients.</p>
+        <p><strong>3.</strong> I-set up ang support email address (support@yourdomain.com).</p>
+        <p><strong>4.</strong> Gumawa ng client onboarding checklist na gagamitin mo lagi.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang customer retention ay mas cost-effective kaysa customer acquisition</li>
+        <li>Mag-set up ng support system: email, FAQ, at SLA</li>
+        <li>Ang good onboarding ay nagse-set ng tamang expectations at nagre-reduce ng issues</li>
+        <li>Ang regular communication ay nagbi-build ng trust at loyalty</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>HubSpot Academy: Customer Success for SaaS</strong> — Libreng kurso sa customer success. <a href="https://academy.hubspot.com/courses/customer-success" target="_blank" rel="noopener">I-enroll (libre)</a></li>
+        <li><strong>Intercom</strong> — Customer messaging platform na may free tier. <a href="https://www.intercom.com/" target="_blank" rel="noopener">Tingnan</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'a' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

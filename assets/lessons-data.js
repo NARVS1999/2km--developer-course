@@ -1,23 +1,21 @@
-// ============================================================
-// SINGLE SOURCE OF TRUTH — All lessons in order
-//
-// Edit this file to add, remove, or reorder lessons.
-// The sidebar, prev/next nav, and sequence tracker
-// all derive from this list automatically.
-//
-// Each entry:
-//   id     — unique prefix (used as the filename prefix and ID)
-//   title  — display name in sidebar / nav
-//   file   — filename of the lesson HTML (no directory prefix)
-//   status — "completed" | "in-progress" | "pending"
-//
-// IMPORTANT: Do NOT include a "lessons/" directory prefix in `file`.
-// The sidebar.js and lesson-nav.js scripts derive the correct path
-// automatically from the current page location.
-// ============================================================
 window.LESSONS = [
-  // Example entries — replace with your own lessons:
-  // { id: '0001', title: 'Lesson One',   file: '0001-lesson-one.html',   status: 'completed' },
-  // { id: '0002', title: 'Lesson Two',   file: '0002-lesson-two.html',   status: 'in-progress' },
-  // { id: '0003', title: 'Lesson Three', file: '0003-lesson-three.html', status: 'pending' },
+  { id: '0001', title: 'Freelancing Mindset & Personal Branding',  file: '0001-freelancing-mindset.html',     status: 'pending' },
+  { id: '0002', title: 'Portfolio Website na Mapapansin',         file: '0002-portfolio-website.html',       status: 'pending' },
+  { id: '0003', title: 'Prospecting at Outreach Strategies',       file: '0003-prospecting-outreach.html',    status: 'pending' },
+  { id: '0004', title: 'Pricing, Contracts, at Basic Accounting',  file: '0004-pricing-contracts-accounting.html', status: 'pending' },
+  { id: '0005', title: 'Building Full-Stack Web Apps',             file: '0005-full-stack-web-apps.html',     status: 'pending' },
+  { id: '0006', title: 'Performance & SEO Basics',                 file: '0006-performance-seo.html',         status: 'pending' },
+  { id: '0007', title: 'Automation & No-Code',                     file: '0007-automation-no-code.html',      status: 'pending' },
+  { id: '0008', title: 'WordPress + Elementor for Quick Sites',    file: '0008-wordpress-elementor.html',     status: 'pending' },
+  { id: '0009', title: 'Blogging & Technical Writing',             file: '0009-blogging-technical-writing.html', status: 'pending' },
+  { id: '0010', title: 'Twitter/X & LinkedIn Growth',              file: '0010-linkedin-growth.html',         status: 'pending' },
+  { id: '0011', title: 'Video & YouTube para sa Developer Brand',  file: '0011-video-youtube-brand.html',     status: 'pending' },
+  { id: '0012', title: 'Validating Ideas at Building MVP',         file: '0012-validating-ideas-mvp.html',    status: 'pending' },
+  { id: '0013', title: 'Payment Integration',                      file: '0013-payment-integration.html',     status: 'pending' },
+  { id: '0014', title: 'Product Launch Strategy',                  file: '0014-product-launch.html',          status: 'pending' },
+  { id: '0015', title: 'Customer Support & Retention',             file: '0015-customer-support-retention.html', status: 'pending' },
+  { id: '0016', title: 'Building a Remote Team',                   file: '0016-building-remote-team.html',    status: 'pending' },
+  { id: '0017', title: 'Project Management Tools',                 file: '0017-project-management-tools.html',status: 'pending' },
+  { id: '0018', title: 'Tax Compliance sa Pilipinas',              file: '0018-tax-compliance.html',          status: 'pending' },
+  { id: '0019', title: 'Sales Funnel & Advanced Marketing',        file: '0019-sales-funnel-marketing.html',  status: 'pending' },
 ];

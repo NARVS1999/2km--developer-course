@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0011: Video &amp; YouTube para sa Developer Brand</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0011: Video &amp; YouTube para sa Developer Brand</h1>
+      <p><em>Ang video content ang pinaka-engaging na medium — matutong gumawa ng dev tutorials at mag-upload sa YouTube.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makapag-record at maka-upload ka ng iyong unang dev tutorial sa YouTube.
+      </div>
+
+      <h2>Bakit Video?</h2>
+      <p>Ang video content ay may pinakamataas na engagement rate sa lahat ng content types:</p>
+      <ul>
+        <li><strong>Trust factor:</strong> Nakikita ka ng audience — mas madali kang pagkatiwalaan</li>
+        <li><strong>YouTube ay search engine:</strong> Pangalawa ito sa Google sa search traffic</li>
+        <li><strong>Evergreen content:</strong> Ang tutorial video mo ngayon ay pwedeng manood ng views for years</li>
+        <li><strong>Differentiation:</strong> Kakaunti ang Pinoy dev tutorial creators — malaki ang opportunity</li>
+      </ul>
+
+      <h2>Anong Klase ng Video ang Gagawin?</h2>
+      <p>Hindi kailangan maging high-production. Simulan sa simple:</p>
+      <ul>
+        <li><strong>Screen recording + voiceover:</strong> I-record ang screen mo habang nag-co-code</li>
+        <li><strong>Tutorial:</strong> "Paano gumawa ng portfolio website gamit ang Next.js"</li>
+        <li><strong>Tool review:</strong> "5 Tools na Ginagamit Ko Bilang Freelance Web Developer"</li>
+        <li><strong>Build in public:</strong> "Gumagawa Ako ng E-Commerce Site — Day 1"</li>
+      </ul>
+
+      <h2>Basic Video Setup</h2>
+      <p>Hindi kailangan ng mamahaling equipment. Ito ang basic setup:</p>
+      <ul>
+        <li><strong>Screen recording:</strong> OBS Studio (libre)</li>
+        <li><strong>Microphone:</strong> Kahit anong USB mic o earphones mic — mas importante clear audio</li>
+        <li><strong>Video editing:</strong> DaVinci Resolve (libre) o CapCut</li>
+        <li><strong>Thumbnail:</strong> Canva (libre) para gumawa ng eye-catching thumbnails</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Bakit maganda ang YouTube para sa freelancer?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Pangalawa ito sa Google sa search traffic</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Libre lang mag-upload</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Pwede kang kumita agad sa ads</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Anong libreng screen recording tool ang pwedeng gamitin?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Adobe Premiere</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> OBS Studio</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Final Cut Pro</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: First YouTube Tutorial</h3>
+        <p><strong>1.</strong> Pumili ng topic para sa tutorial (e.g., "Paano Gumawa ng Portfolio Website").</p>
+        <p><strong>2.</strong> I-record ang screen gamit ang OBS Studio habang nagde-demo.</p>
+        <p><strong>3.</strong> I-edit ang video (cut mistakes, add text).</p>
+        <p><strong>4.</strong> Gumawa ng thumbnail at i-upload sa YouTube.</p>
+        <p><strong>5.</strong> I-share sa LinkedIn at Twitter.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang video content ay nagbi-build ng trust at authority</li>
+        <li>YouTube ang pangalawang pinakamalaking search engine</li>
+        <li>Kailangan lang ng OBS Studio (libre) at kahit anong mic para magsimula</li>
+        <li>Mag-upload ng tutorial at i-share sa social media</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: YouTube Masterclass — Phil Ebiner</strong> — Kumpletong YouTube course mula sa pagre-record hanggang sa pagmo-monetize. <a href="https://www.udemy.com/course/youtube-masterclass/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>OBS Studio</strong> — Libreng screen recording at streaming software. <a href="https://obsproject.com/" target="_blank" rel="noopener">I-download</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'a', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

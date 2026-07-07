@@ -1,19 +1,30 @@
 {
-  "title": "Course Title",
-  "description": "Brief description of the course",
-  "totalLessons": 0,
+  "title": "2KM Developer Course",
+  "description": "Gawing Negosyo ang Pagiging Developer — ₱2,000/buwan na Budget. 5 phases, 10 months, 19 lessons.",
+  "totalLessons": 19,
   "completed": 0,
   "inProgress": 0,
-  "pending": 0,
-  "lastUpdated": "",
+  "pending": 19,
+  "lastUpdated": "2026-07-07",
   "lessons": [
-    {
-      "id": "0001",
-      "title": "Lesson Title",
-      "file": "0001-lesson-title.html",
-      "status": "pending",
-      "topics": [],
-      "prerequisites": []
-    }
+    { "id": "0001", "title": "Freelancing Mindset & Personal Branding",  "file": "0001-freelancing-mindset.html",     "status": "pending", "topics": ["imposter syndrome", "niche selection", "LinkedIn optimization", "elevator pitch"], "prerequisites": [] },
+    { "id": "0002", "title": "Portfolio Website na Mapapansin",         "file": "0002-portfolio-website.html",       "status": "pending", "topics": ["portfolio structure", "case studies", "contact form", "Netlify/Vercel hosting"], "prerequisites": ["0001"] },
+    { "id": "0003", "title": "Prospecting at Outreach Strategies",       "file": "0003-prospecting-outreach.html",    "status": "pending", "topics": ["cold emailing", "Upwork proposals", "LinkedIn outreach", "follow-up strategies"], "prerequisites": ["0001", "0002"] },
+    { "id": "0004", "title": "Pricing, Contracts, at Basic Accounting",  "file": "0004-pricing-contracts-accounting.html", "status": "pending", "topics": ["fixed vs hourly vs value-based pricing", "service agreements", "invoicing", "BIR basics"], "prerequisites": ["0003"] },
+    { "id": "0005", "title": "Building Full-Stack Web Apps",             "file": "0005-full-stack-web-apps.html",     "status": "pending", "topics": ["Next.js", "MERN stack", "headless CMS", "authentication", "deployment"], "prerequisites": [] },
+    { "id": "0006", "title": "Performance & SEO Basics",                 "file": "0006-performance-seo.html",         "status": "pending", "topics": ["Core Web Vitals", "Lighthouse", "PageSpeed Insights", "SEO fundamentals"], "prerequisites": ["0005"] },
+    { "id": "0007", "title": "Automation & No-Code",                     "file": "0007-automation-no-code.html",      "status": "pending", "topics": ["Make.com", "Zapier", "API integrations", "workflow automation"], "prerequisites": [] },
+    { "id": "0008", "title": "WordPress + Elementor for Quick Sites",    "file": "0008-wordpress-elementor.html",     "status": "pending", "topics": ["WordPress setup", "Elementor", "themes", "plugins", "WooCommerce"], "prerequisites": [] },
+    { "id": "0009", "title": "Blogging & Technical Writing",             "file": "0009-blogging-technical-writing.html", "status": "pending", "topics": ["content marketing", "technical writing", "Hashnode", "Dev.to"], "prerequisites": ["0010"] },
+    { "id": "0010", "title": "Twitter/X & LinkedIn Growth",              "file": "0010-linkedin-growth.html",         "status": "pending", "topics": ["personal branding", "content strategy", "networking", "lead generation"], "prerequisites": ["0009"] },
+    { "id": "0011", "title": "Video & YouTube para sa Developer Brand",  "file": "0011-video-youtube-brand.html",     "status": "pending", "topics": ["screen recording", "OBS Studio", "DaVinci Resolve", "YouTube SEO"], "prerequisites": ["0010"] },
+    { "id": "0012", "title": "Validating Ideas at Building MVP",         "file": "0012-validating-ideas-mvp.html",    "status": "pending", "topics": ["lean startup", "MVP", "idea validation", "landing page test", "no-code prototyping"], "prerequisites": [] },
+    { "id": "0013", "title": "Payment Integration",                      "file": "0013-payment-integration.html",     "status": "pending", "topics": ["Stripe", "Paymongo", "subscription models", "checkout flow"], "prerequisites": ["0012"] },
+    { "id": "0014", "title": "Product Launch Strategy",                  "file": "0014-product-launch.html",          "status": "pending", "topics": ["Product Hunt", "BetaList", "launch preparation", "promotion"], "prerequisites": ["0013"] },
+    { "id": "0015", "title": "Customer Support & Retention",             "file": "0015-customer-support-retention.html", "status": "pending", "topics": ["customer success", "support systems", "onboarding", "retention strategies"], "prerequisites": ["0014"] },
+    { "id": "0016", "title": "Building a Remote Team",                   "file": "0016-building-remote-team.html",    "status": "pending", "topics": ["hiring VAs", "remote team management", "delegation", "OnlineJobs.ph"], "prerequisites": [] },
+    { "id": "0017", "title": "Project Management Tools",                 "file": "0017-project-management-tools.html","status": "pending", "topics": ["Trello", "ClickUp", "Notion", "workflow setup"], "prerequisites": ["0016"] },
+    { "id": "0018", "title": "Tax Compliance sa Pilipinas",              "file": "0018-tax-compliance.html",          "status": "pending", "topics": ["DTI registration", "BIR registration", "8% flat rate", "books of accounts", "SSS/PhilHealth"], "prerequisites": [] },
+    { "id": "0019", "title": "Sales Funnel & Advanced Marketing",        "file": "0019-sales-funnel-marketing.html",  "status": "pending", "topics": ["sales funnel", "email sequences", "marketing automation", "lead magnets"], "prerequisites": ["0018"] }
   ]
 }

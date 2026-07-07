@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0016: Building a Remote Team</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0016: Building a Remote Team (Pinoy VAs at Junior Devs)</h1>
+      <p><em>Para mag-scale ang iyong freelancing business, kailangan mong mag-hire at mag-delegate.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng job description para sa isang VA o junior dev at malaman ang process ng pag-hire at pag-manage ng remote team.
+      </div>
+
+      <h2>Kailan Ka Dapat Mag-hire?</h2>
+      <p>Maraming freelancers ang naghihintay na "ready" bago mag-hire. Ang totoo, mag-hire ka kapag:</p>
+      <ul>
+        <li><strong>Overloaded ka na:</strong> May more work ka sa kaya mong i-handle mag-isa</li>
+        <li><strong>May low-value tasks:</strong> Gumugugol ka ng oras sa admin work na pwedeng i-delegate</li>
+        <li><strong>May consistent income:</strong> Kaya mong sustentuhan ang sahod ng team member</li>
+      </ul>
+
+      <h2>Anong Klase ng Tauhan ang Kailangan Mo?</h2>
+      <ul>
+        <li><strong>VA (Virtual Assistant):</strong> For admin tasks, scheduling, client communication, social media management. ₱15,000-₱25,000/month</li>
+        <li><strong>Junior Developer:</strong> For coding tasks sa ilalim ng supervision mo. ₱20,000-₱35,000/month</li>
+        <li><strong>Designer:</strong> For UI/UX, graphics, at mockups</li>
+        <li><strong>Content Writer:</strong> For blog posts at social media content</li>
+      </ul>
+
+      <h2>Saan Makakahanap ng Tauhan</h2>
+      <ul>
+        <li><strong>OnlineJobs.ph:</strong> Pinaka-popular na platform para sa Pinoy VAs</li>
+        <li><strong>Upwork:</strong> Pwedeng mag-post ng job at mag-interview</li>
+        <li><strong>Facebook Groups:</strong> "Freelance Philippines," "VA Philippines"</li>
+        <li><strong>Referrals:</strong> Tanungin ang network mo kung may kilala silang naghahanap ng work</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Kailan ang tamang oras para mag-hire ng VA o junior dev?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Sa unang buwan pa lang ng freelancing</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Kapag overloaded ka na at may consistent kang income</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Kapag may naka-ipon ka na na ₱1M</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Saan ang pinaka-popular na platform para humanap ng Pinoy VA?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> LinkedIn</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> OnlineJobs.ph</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Indeed</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Job Description at Hiring Plan</h3>
+        <p><strong>1.</strong> Gumawa ng job description para sa role na gusto mong i-hire (VA o junior dev).</p>
+        <p><strong>2.</strong> Ilista ang tasks na ide-delegate mo.</p>
+        <p><strong>3.</strong> Gumawa ng interview questions at evaluation criteria.</p>
+        <p><strong>4.</strong> I-post ang job sa OnlineJobs.ph o Facebook groups.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Mag-hire kapag overloaded ka na at may consistent income</li>
+        <li>Magsimula sa VA for admin tasks, then junior dev for coding</li>
+        <li>OnlineJobs.ph ang best platform para sa Pinoy VAs</li>
+        <li>Ang delegation ay susi para mag-scale ang business</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: How to Hire &amp; Manage Virtual Teams — Chris Ducker</strong> — Paano mag-hire, mag-train, at mag-manage ng remote team. <a href="https://www.udemy.com/course/how-to-hire-manage-virtual-teams/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>OnlineJobs.ph</strong> — Platform para humanap ng Pinoy VAs. <a href="https://onlinejobs.ph/" target="_blank" rel="noopener">Tingnan</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

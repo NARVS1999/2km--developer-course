@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2KM Developer Course</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="landing">
+
+  <h1>2KM Developer Course</h1>
+  <p class="subtitle">Gawing Negosyo ang Pagiging Developer — ₱2,000/buwan na Budget</p>
+
+  <ul class="desc">
+    <li>Matutong mag-freelance at kumuha ng clients mula sa Pilipinas at abroad</li>
+    <li>Build ng portfolio at personal brand na aakit ng high-ticket clients</li>
+    <li>Mag-level up sa in-demand tech stack (Next.js, SEO, Automation)</li>
+    <li>Gumawa at mag-launch ng sariling digital product o SaaS</li>
+    <li>Mag-scale sa pamamagitan ng pag-hire at pag-outsource</li>
+    <li>Maging compliant sa BIR, DTI, at iba pang legal requirements</li>
+  </ul>
+
+  <a href="lessons/0001-freelancing-mindset.html" class="btn-start">Start the Course</a>
+
+  <div class="phases">
+    <h2>Course Overview</h2>
+
+    <div class="phase-item">
+      <span class="phase-num">Phase 1</span>
+      <span class="phase-name">Freelancing Foundations</span>
+      <span class="phase-count">4 lessons · Month 1-2</span>
+    </div>
+    <div class="phase-item">
+      <span class="phase-num">Phase 2</span>
+      <span class="phase-name">Specialized Skills for High-Ticket Clients</span>
+      <span class="phase-count">4 lessons · Month 3-4</span>
+    </div>
+    <div class="phase-item">
+      <span class="phase-num">Phase 3</span>
+      <span class="phase-name">Marketing &amp; Sales for Developers</span>
+      <span class="phase-count">3 lessons · Month 5-6</span>
+    </div>
+    <div class="phase-item">
+      <span class="phase-num">Phase 4</span>
+      <span class="phase-name">Building Digital Products &amp; SaaS</span>
+      <span class="phase-count">4 lessons · Month 7-8</span>
+    </div>
+    <div class="phase-item">
+      <span class="phase-num">Phase 5</span>
+      <span class="phase-name">Scaling &amp; Operations</span>
+      <span class="phase-count">4 lessons · Month 9-10</span>
+    </div>
+  </div>
+
+</div>
+
+<script src="assets/lessons-data.js"></script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

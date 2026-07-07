@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0007: Automation &amp; No-Code for Faster Delivery</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0007: Automation &amp; No-Code for Faster Delivery</h1>
+      <p><em>Gamit ang automation tools, mas mabilis kang makakapag-deliver ng projects at makakapag-serve ng mas maraming clients.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Makagawa ka ng automated workflow (hal. client onboarding o lead generation) gamit ang Make.com (dating Integromat) o Zapier.
+      </div>
+
+      <h2>Bakit Automation?</h2>
+      <p>Bilang developer, ang oras mo ay pera. Ang automation ay nag-aalis ng repetitive tasks para mag-focus ka sa high-value work. Ilang bagay na pwedeng i-automate:</p>
+      <ul>
+        <li><strong>Client onboarding:</strong> Auto-send ng contract, invoice, at welcome email pag nag-sign ang client</li>
+        <li><strong>Lead generation:</strong> Auto-capture ng LinkedIn leads papunta sa CRM o spreadsheet</li>
+        <li><strong>Invoicing:</strong> Auto-generate at send ng invoice monthly</li>
+        <li><strong>Social media posting:</strong> Schedule ng posts sa LinkedIn/Twitter</li>
+      </ul>
+
+      <h2>Make.com (dating Integromat) Basics</h2>
+      <p>Ang <strong>Make.com</strong> ay isang no-code automation platform. Ganito ang basic concepts:</p>
+      <ul>
+        <li><strong>Scenario:</strong> Ang automation workflow mo</li>
+        <li><strong>Trigger:</strong> Ang event na magsisimula ng automation (e.g., "new email," "new form submission")</li>
+        <li><strong>Modules:</strong> Ang mga actions na gagawin (e.g., "send email," "add row to Google Sheets")</li>
+        <li><strong>Router:</strong> Para sa conditional logic (if-then)</li>
+      </ul>
+
+      <h2>Sample Automation: Lead Capture</h2>
+      <p>Gumawa ng scenario na ganito:</p>
+      <pre><code>Trigger: New lead sa contact form mo
+  → Module 1: Add row sa Google Sheet (name, email, message)
+  → Module 2: Send email sa iyo (notification)
+  → Module 3: Send auto-reply sa lead (thank you + next steps)</code></pre>
+      <p>Ito ay magagawa sa ilang clicks lang sa Make.com — walang coding na kailangan.</p>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang tawag sa event na magsisimula ng automation sa Make.com?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Trigger</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Starter</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Beginning</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Alin sa mga sumusunod ang pwedeng i-automate para sa freelancer?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Client onboarding (send contract + invoice)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> Interview ng potential clients</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Pag-debug ng code</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Lead Capture Workflow</h3>
+        <p><strong>1.</strong> Mag-sign up sa Make.com (free tier).</p>
+        <p><strong>2.</strong> Gumawa ng scenario kung saan ang trigger ay "New form submission" (gamit ang Webhook).</p>
+        <p><strong>3.</strong> I-save ang data sa Google Sheets.</p>
+        <p><strong>4.</strong> Magpadala ng auto-reply email sa lead.</p>
+        <p><strong>5.</strong> I-integrate ito sa portfolio contact form mo.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang automation ay nagse-save ng oras para mag-focus ka sa high-value work</li>
+        <li>Make.com ay no-code platform para sa automation workflows</li>
+        <li>Automate ang client onboarding, lead capture, invoicing, at social media</li>
+        <li>Mas marami kang clients na mapag-seserve nang hindi nadadagdagan ang workload</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: Make from Beginner to Pro: AI Automations &amp; AI Agents</strong> — Step-by-step automation course. <a href="https://www.udemy.com/course/make-from-beginner-to-pro-ai-automations-and-ai-agents/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>Make.com Documentation</strong> — Libreng guides at tutorials. <a href="https://www.make.com/en/help" target="_blank" rel="noopener">Basahin</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'a', q2: 'a' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>

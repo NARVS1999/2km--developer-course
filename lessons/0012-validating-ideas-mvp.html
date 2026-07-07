@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0012: Validating Business Ideas at Building MVP</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
+</head>
+<body>
+<button class="theme-toggle" id="themeToggle" title="Toggle theme">&#9788;</button>
+<div class="lesson-layout">
+  <aside class="lesson-sidebar" id="lesson-sidebar"></aside>
+  <main class="lesson-main">
+    <div class="lesson-container">
+
+      <h1>0012: Validating Business Ideas at Building MVP</h1>
+      <p><em>Bago ka mag-invest ng maraming oras at pera sa isang produkto, alamin mo muna kung may demand.</em></p>
+
+      <div class="info">
+        <strong>Goal ng Lesson na Ito</strong>
+        Magkaroon ka ng isang validated product idea at landing page/mockup na pwedeng i-test sa target audience.
+      </div>
+
+      <h2>Ang Lean Startup Approach</h2>
+      <p>Ang <strong>Lean Startup</strong> ni Eric Ries ay tungkol sa pag-build ng produkto na gustong-gusto ng market — hindi lang kung ano ang gusto mong i-build. Key concepts:</p>
+      <ul>
+        <li><strong>Build-Measure-Learn:</strong> Gumawa ng maliit na bersyon → sukatin ang response → matuto at mag-iterate</li>
+        <li><strong>MVP (Minimum Viable Product):</strong> Ang pinakasimpleng bersyon na pwedeng i-ship para ma-test ang assumption</li>
+        <li><strong>Pivot:</strong> Kapag hindi gumagana ang idea, mag-shift ng direction</li>
+      </ul>
+
+      <h2>Paano Mag-validate ng Idea</h2>
+      <p>Bago mag-code, i-validate mo muna gamit ang mga ito:</p>
+      <ul>
+        <li><strong>Landing page test:</strong> Gumawa ng landing page na nagde-describe ng product mo. Kung maraming nag-sign up, may demand</li>
+        <li><strong>Customer interviews:</strong> Kausapin ang 10-20 target users. Ano ang problema nila? Magbabayad ba sila?</li>
+        <li><strong>Competitor analysis:</strong> Mayroon na bang similar product? Ano ang kulang? Pwede mo bang gawin ng mas mahusay?</li>
+        <li><strong>Pre-sell:</strong> I-offer ang product bago mo pa ito gawin. Kung may bumili, validated ang idea</li>
+      </ul>
+
+      <h2>Building ng MVP</h2>
+      <p>Hindi kailangan ng full-featured app. Pwedeng:</p>
+      <ul>
+        <li><strong>Landing page</strong> gamit ang Next.js o Carrd (no-code)</li>
+        <li><strong>Form:</strong> Google Forms o Typeform para mag-collect ng feedback</li>
+        <li><strong>No-code MVP:</strong> Bubble o Glide para mabilis na prototype</li>
+        <li><strong>Manual MVP:</strong> Gawin manually ang process at automate later (hal. manual email confirmation)</li>
+      </ul>
+
+      <h2>Quick Quiz</h2>
+
+      <div class="quiz-item">
+        <div class="quiz-question">1. Ano ang ibig sabihin ng MVP?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> Most Valuable Product</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> Minimum Viable Product</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> Maximum Viable Product</label>
+        </div>
+        <div class="quiz-feedback" id="feedback1"></div>
+      </div>
+
+      <div class="quiz-item">
+        <div class="quiz-question">2. Ano ang unang dapat gawin bago mag-code ng product?</div>
+        <div class="quiz-options">
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> Mag-hire ng team</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> I-validate ang idea (landing page, interviews, pre-sell)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> Gumawa ng full-featured app</label>
+        </div>
+        <div class="quiz-feedback" id="feedback2"></div>
+      </div>
+
+      <button class="quiz-submit" onclick="checkQuiz()">Check Answers</button>
+
+      <div class="project">
+        <h3>Mini-Project: Landing Page Validation</h3>
+        <p><strong>1.</strong> Pumili ng product idea na gusto mong i-build.</p>
+        <p><strong>2.</strong> Gumawa ng landing page na nagde-describe ng product at may "Sign up for early access" form.</p>
+        <p><strong>3.</strong> I-share sa LinkedIn/Facebook groups at i-track ang sign-ups.</p>
+        <p><strong>4.</strong> Kung may 10+ sign-ups, may potential ang idea.</p>
+      </div>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Ang Lean Startup approach ay Build-Measure-Learn cycle</li>
+        <li>I-validate ang idea bago mag-code — landing page, interviews, pre-sell</li>
+        <li>Ang MVP ay ang pinakasimpleng bersyon para ma-test ang assumption</li>
+        <li>Huwag matakot mag-pivot kung hindi gumagana ang idea</li>
+      </ul>
+
+      <div class="info">
+        <strong>Questions?</strong>
+        Balikan ang lesson na ito o magtanong sa agent para sa clarification.
+      </div>
+
+      <h2>Recommended Resource</h2>
+      <p><em>Palalimin ang iyong pagkaunawa sa lesson na ito:</em></p>
+      <ul>
+        <li><strong>Udemy: The Lean Startup — Eric Ries</strong> — Lean methodology para sa mga nagtatayo ng negosyo. <a href="https://www.udemy.com/course/the-lean-startup/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+        <li><strong>Udemy: SaaS Masterclass: Build a SaaS App</strong> — Step-by-step SaaS building course. <a href="https://www.udemy.com/course/saas-masterclass/" target="_blank" rel="noopener">Bisitahin (₱599 sale)</a></li>
+      </ul>
+
+      <div class="lesson-nav"></div>
+
+    </div>
+  </main>
+</div>
+
+<script src="../assets/lessons-data.js"></script>
+<script src="../assets/sidebar.js"></script>
+<script src="../assets/lesson-nav.js"></script>
+<script>
+  function checkQuiz() {
+    var answers = { q1: 'b', q2: 'b' };
+    for (var key in answers) {
+      var sel = document.querySelector('input[name="' + key + '"]:checked');
+      var fb = document.getElementById('feedback' + key.slice(1));
+      if (!sel) {
+        fb.textContent = 'Please select an answer.';
+        fb.className = 'quiz-feedback incorrect';
+        continue;
+      }
+      if (sel.value === answers[key]) {
+        fb.textContent = '\u2705 Correct! Well done.';
+        fb.className = 'quiz-feedback correct';
+      } else {
+        fb.textContent = '\u274C Incorrect. Review the material and try again.';
+        fb.className = 'quiz-feedback incorrect';
+      }
+    }
+  }
+</script>
+<script>
+  (function() {
+    var btn = document.getElementById('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var isDark = html.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          html.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+        } else {
+          html.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>
